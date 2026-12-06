@@ -1,1 +1,0 @@
-# desinformacao-whatsapp-ufc
